@@ -1,10 +1,17 @@
-package com.example;
-
-/**
- * Hello world!
- */
-public class App {
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+void main() {
+	IO.println("Hola mundo!!!");
+	
+	int x = 3;
+	double y = 3.4;
+	String nombre = "Mario";
+	
+    var persona1 = new Persona();
+    
+    persona1.setNombre("Susana");
+    
+    var persona2 = new Persona();
+    
+    persona2.setNombre("Susana");
+    
+    boolean cmpPersona = persona1.equals(persona2);
 }
